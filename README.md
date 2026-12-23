@@ -14,7 +14,7 @@
 <br></br>
 
 ### About me :grinning:
-I'm an Analyst under Model Risk Management at BNY.
+I'm an Associate @ Model Risk at BNY.
 
 ### Alma mater :mortar_board:
 - Chennai Mathematical Institute  [CMI](https://www.cmi.ac.in/) '24 (*M.Sc. Data Science*)
