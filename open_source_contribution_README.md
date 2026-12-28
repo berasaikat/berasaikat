@@ -1,4 +1,4 @@
-## 🤝 Contributions to Other Repositories
+## 🤝 pandas contributions
 
 ![Merged PRs](https://img.shields.io/badge/pandas-4%20Merged%20PRs-150458?logo=pandas)
 ![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-success)
